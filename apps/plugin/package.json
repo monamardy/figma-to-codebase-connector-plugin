@@ -1,0 +1,25 @@
+{
+  "name": "@fcc/plugin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Figma plugin: main thread, React UI, and the review screens (M4).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fcc/code-analysis": "*",
+    "@fcc/connector-github": "*",
+    "@fcc/contracts": "*",
+    "@fcc/core": "*",
+    "@fcc/figma-extract": "*",
+    "@fcc/framework-react": "*",
+    "@fcc/matching": "*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7"
+  }
+}

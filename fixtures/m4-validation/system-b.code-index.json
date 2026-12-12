@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "connectorId": "local-fixture",
+  "location": "system-b",
+  "ref": "working-tree",
+  "framework": {
+    "adapterId": "react",
+    "name": "react",
+    "version": "18.3.1",
+    "confidence": 0.9
+  },
+  "filesScanned": 4,
+  "components": [
+    {
+      "id": "src/components/Chip/Chip.tsx#Chip",
+      "name": "Chip",
+      "adapterId": "react",
+      "filePath": "src/components/Chip/Chip.tsx",
+      "line": 9,
+      "exported": true,
+      "exportNames": [
+        "Chip"
+      ],
+      "declaration": "function",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "label",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "tone",
+          "type": "\"neutral\" | \"info\"",
+          "optional": true,
+          "defaultValue": "\"neutral\""
+        },
+        {
+          "name": "children",
+          "type": "ReactNode",
+          "optional": true
+        }
+      ],
+      "variants": [
+        {
+          "prop": "tone",
+          "values": [
+            "neutral",
+            "info"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: Chip",
+        "returns JSX",
+        "exported as Chip",
+        "props from ChipProps",
+        "variant union on tone: neutral | info"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/Toggle/Toggle.tsx#Toggle",
+      "name": "Toggle",
+      "adapterId": "react",
+      "filePath": "src/components/Toggle/Toggle.tsx",
+      "line": 7,
+      "exported": true,
+      "exportNames": [
+        "Toggle"
+      ],
+      "declaration": "arrow",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "checked",
+          "type": "boolean",
+          "optional": false
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "optional": true
+        },
+        {
+          "name": "size",
+          "type": "\"sm\" | \"md\"",
+          "optional": true,
+          "defaultValue": "\"md\""
+        }
+      ],
+      "variants": [
+        {
+          "prop": "size",
+          "values": [
+            "sm",
+            "md"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: Toggle",
+        "returns JSX",
+        "exported as Toggle",
+        "props from ToggleProps",
+        "variant union on size: sm | md"
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "stories": [],
+  "tokens": [
+    {
+      "name": "color-info",
+      "value": "#0055ff",
+      "source": "css-variable:src/tokens.css"
+    },
+    {
+      "name": "space-compact",
+      "value": "4px",
+      "source": "css-variable:src/tokens.css"
+    }
+  ],
+  "diagnostics": [
+    {
+      "filePath": "src/components/Chip/Chip.tsx",
+      "line": 10,
+      "severity": "info",
+      "message": "Dynamic className expression is not analysed."
+    }
+  ]
+}

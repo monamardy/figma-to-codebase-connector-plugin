@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "fileKey": "fixture-a",
+  "fileName": "Synthetic design system A",
+  "scanScope": "all-pages",
+  "pagesScanned": [
+    "Components"
+  ],
+  "componentSets": [
+    {
+      "id": "set-button",
+      "name": "Button",
+      "pageName": "Components",
+      "description": "",
+      "variantGroups": [
+        {
+          "name": "Variant",
+          "values": [
+            "primary",
+            "secondary"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Icon left",
+          "type": "BOOLEAN"
+        }
+      ],
+      "instanceCount": 0
+    },
+    {
+      "id": "set-avatar",
+      "name": "Avatar",
+      "pageName": "Components",
+      "description": "",
+      "variantGroups": [
+        {
+          "name": "Size",
+          "values": [
+            "small",
+            "large"
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "Image",
+          "type": "INSTANCE_SWAP"
+        }
+      ],
+      "instanceCount": 0
+    },
+    {
+      "id": "set-badge",
+      "name": "Badge",
+      "pageName": "Components",
+      "description": "",
+      "variantGroups": [
+        {
+          "name": "Tone",
+          "values": [
+            "neutral",
+            "success",
+            "warning"
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        }
+      ],
+      "instanceCount": 0
+    },
+    {
+      "id": "set-icon",
+      "name": "Icon",
+      "pageName": "Components",
+      "description": "",
+      "variantGroups": [
+        {
+          "name": "Name",
+          "values": [
+            "arrow",
+            "close",
+            "check"
+          ]
+        }
+      ],
+      "properties": [],
+      "instanceCount": 0
+    }
+  ],
+  "components": [
+    {
+      "id": "card",
+      "name": "Card",
+      "pageName": "Components",
+      "description": "",
+      "variantValues": {},
+      "properties": [
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Elevated",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Footer",
+          "type": "BOOLEAN"
+        }
+      ],
+      "instanceCount": 0
+    },
+    {
+      "id": "tooltip",
+      "name": "Tooltip",
+      "pageName": "Components",
+      "description": "",
+      "variantValues": {},
+      "properties": [],
+      "instanceCount": 0
+    }
+  ],
+  "variables": [
+    {
+      "id": "var-brand",
+      "name": "color/brand/primary",
+      "collectionId": "c",
+      "resolvedType": "COLOR"
+    },
+    {
+      "id": "var-space",
+      "name": "space/4",
+      "collectionId": "c",
+      "resolvedType": "FLOAT"
+    }
+  ]
+}

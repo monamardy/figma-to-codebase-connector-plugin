@@ -1,0 +1,659 @@
+{
+  "schemaVersion": 1,
+  "connectorId": "local-fixture",
+  "location": "system-a",
+  "ref": "working-tree",
+  "framework": {
+    "adapterId": "react",
+    "name": "react",
+    "version": "18.3.1",
+    "confidence": 0.9
+  },
+  "filesScanned": 17,
+  "components": [
+    {
+      "id": "src/components/Avatar/index.tsx#AvatarBase",
+      "name": "AvatarBase",
+      "adapterId": "react",
+      "filePath": "src/components/Avatar/index.tsx",
+      "line": 9,
+      "exported": true,
+      "exportNames": [
+        "Avatar"
+      ],
+      "declaration": "function",
+      "wrappers": [
+        "memo"
+      ],
+      "props": [
+        {
+          "name": "src",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "alt",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "size",
+          "type": "\"small\" | \"large\"",
+          "optional": true,
+          "defaultValue": "\"small\""
+        }
+      ],
+      "variants": [
+        {
+          "prop": "size",
+          "values": [
+            "small",
+            "large"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: AvatarBase",
+        "returns JSX",
+        "not exported from this file",
+        "props from AvatarProps",
+        "variant union on size: small | large",
+        "Avatar = memo(AvatarBase) alias"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/Badge/badge-list.tsx#BadgeList",
+      "name": "BadgeList",
+      "adapterId": "react",
+      "filePath": "src/components/Badge/badge-list.tsx",
+      "line": 11,
+      "exported": true,
+      "exportNames": [
+        "BadgeList"
+      ],
+      "declaration": "function",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "items",
+          "type": "string[]",
+          "optional": false
+        },
+        {
+          "name": "tone",
+          "type": "Tone",
+          "optional": true,
+          "defaultValue": "\"neutral\""
+        }
+      ],
+      "variants": [
+        {
+          "prop": "tone",
+          "values": [
+            "neutral",
+            "success",
+            "warning"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [
+          "tailwind"
+        ],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": [
+          "bg-gray-100",
+          "flex",
+          "gap-2",
+          "px-2",
+          "py-1",
+          "rounded-full",
+          "text-sm"
+        ]
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: BadgeList",
+        "returns JSX",
+        "exported as BadgeList",
+        "props from BadgeListProps",
+        "variant union on tone: neutral | success | warning"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/Button/Button.tsx#Button",
+      "name": "Button",
+      "adapterId": "react",
+      "filePath": "src/components/Button/Button.tsx",
+      "line": 20,
+      "exported": true,
+      "exportNames": [
+        "Button"
+      ],
+      "declaration": "function",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "variant",
+          "type": "\"primary\" | \"secondary\"",
+          "optional": true,
+          "defaultValue": "\"primary\""
+        },
+        {
+          "name": "size",
+          "type": "ButtonSize",
+          "optional": true,
+          "defaultValue": "\"md\""
+        },
+        {
+          "name": "iconLeft",
+          "type": "boolean",
+          "optional": true,
+          "defaultValue": "false"
+        },
+        {
+          "name": "onPress",
+          "type": "() => void",
+          "optional": true
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "optional": true,
+          "defaultValue": "false"
+        }
+      ],
+      "variants": [
+        {
+          "prop": "variant",
+          "values": [
+            "primary",
+            "secondary"
+          ]
+        },
+        {
+          "prop": "size",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [
+          "css-modules",
+          "inline-style"
+        ],
+        "styleFiles": [
+          "src/components/Button/Button.module.css"
+        ],
+        "cssModuleClasses": [
+          "root"
+        ],
+        "classNames": []
+      },
+      "usesComponents": [
+        "Icon"
+      ],
+      "tokenRefs": [
+        "--space-2",
+        "tokens.color.brand"
+      ],
+      "evidence": [
+        "name starts with uppercase: Button",
+        "returns JSX",
+        "exported as Button",
+        "props from ButtonProps",
+        "variant union on variant: primary | secondary",
+        "variant union on size: sm | md | lg",
+        "imports stylesheet(s): src/components/Button/Button.module.css",
+        "token references: --space-2, tokens.color.brand"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/Card/Card.tsx#Card",
+      "name": "Card",
+      "adapterId": "react",
+      "filePath": "src/components/Card/Card.tsx",
+      "line": 6,
+      "exported": true,
+      "exportNames": [
+        "Card"
+      ],
+      "declaration": "arrow",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "title",
+          "optional": false
+        },
+        {
+          "name": "elevated",
+          "optional": true,
+          "defaultValue": "false"
+        },
+        {
+          "name": "footer",
+          "optional": false
+        }
+      ],
+      "variants": [],
+      "styling": {
+        "approaches": [],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [
+        "Button"
+      ],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: Card",
+        "returns JSX",
+        "exported as Card",
+        "props type unresolved"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "id": "src/components/Card/Card.tsx#CardHeader",
+      "name": "CardHeader",
+      "adapterId": "react",
+      "filePath": "src/components/Card/Card.tsx",
+      "line": 16,
+      "exported": true,
+      "exportNames": [
+        "CardHeader"
+      ],
+      "declaration": "function",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "optional": false
+        }
+      ],
+      "variants": [],
+      "styling": {
+        "approaches": [
+          "tailwind"
+        ],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": [
+          "card-header"
+        ]
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: CardHeader",
+        "returns JSX",
+        "exported as CardHeader",
+        "props from { children: React.ReactNode }"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/Dynamic/Dynamic.tsx#Dynamic",
+      "name": "Dynamic",
+      "adapterId": "react",
+      "filePath": "src/components/Dynamic/Dynamic.tsx",
+      "line": 7,
+      "exported": true,
+      "exportNames": [
+        "Dynamic"
+      ],
+      "declaration": "function",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "weight",
+          "type": "Weight",
+          "optional": false
+        },
+        {
+          "name": "className",
+          "type": "string",
+          "optional": true
+        },
+        {
+          "name": "tone",
+          "type": "\"a\" | \"b\"",
+          "optional": true
+        }
+      ],
+      "variants": [
+        {
+          "prop": "weight",
+          "values": [
+            "light",
+            "bold"
+          ]
+        },
+        {
+          "prop": "tone",
+          "values": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [
+          "css-modules"
+        ],
+        "styleFiles": [
+          "src/components/Dynamic/Dynamic.module.css"
+        ],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: Dynamic",
+        "returns JSX",
+        "exported as Dynamic",
+        "props from { weight: Weight; className?: string; tone?: \"a\" | \"b\" }",
+        "variant union on weight: light | bold",
+        "variant union on tone: a | b",
+        "imports stylesheet(s): src/components/Dynamic/Dynamic.module.css"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/Icon/Icon.tsx#Icon",
+      "name": "Icon",
+      "adapterId": "react",
+      "filePath": "src/components/Icon/Icon.tsx",
+      "line": 9,
+      "exported": true,
+      "exportNames": [
+        "Icon",
+        "default"
+      ],
+      "declaration": "function",
+      "wrappers": [],
+      "props": [
+        {
+          "name": "name",
+          "type": "\"arrow\" | \"close\" | \"check\"",
+          "optional": false
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "optional": true
+        }
+      ],
+      "variants": [
+        {
+          "prop": "name",
+          "values": [
+            "arrow",
+            "close",
+            "check"
+          ]
+        }
+      ],
+      "styling": {
+        "approaches": [],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: Icon",
+        "returns JSX",
+        "exported as Icon, default",
+        "props from IconProps",
+        "variant union on name: arrow | close | check"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "src/components/LegacyInput/LegacyInput.jsx#LegacyInput",
+      "name": "LegacyInput",
+      "adapterId": "react",
+      "filePath": "src/components/LegacyInput/LegacyInput.jsx",
+      "line": 4,
+      "exported": true,
+      "exportNames": [
+        "LegacyInput"
+      ],
+      "declaration": "class",
+      "wrappers": [],
+      "props": [],
+      "variants": [],
+      "styling": {
+        "approaches": [],
+        "styleFiles": [],
+        "cssModuleClasses": [],
+        "classNames": []
+      },
+      "usesComponents": [],
+      "tokenRefs": [],
+      "evidence": [
+        "name starts with uppercase: LegacyInput",
+        "extends React Component with a render method",
+        "exported as LegacyInput",
+        "props type unresolved"
+      ],
+      "confidence": 0.85
+    }
+  ],
+  "stories": [
+    {
+      "filePath": "src/components/Button/Button.stories.tsx",
+      "line": 12,
+      "exportName": "Primary",
+      "title": "Components/Button",
+      "componentName": "Button",
+      "args": [
+        "label",
+        "variant"
+      ]
+    },
+    {
+      "filePath": "src/components/Button/Button.stories.tsx",
+      "line": 19,
+      "exportName": "Secondary",
+      "title": "Components/Button",
+      "componentName": "Button",
+      "args": [
+        "label",
+        "variant",
+        "size"
+      ]
+    },
+    {
+      "filePath": "src/components/Button/Button.stories.tsx",
+      "line": 27,
+      "exportName": "Disabled",
+      "title": "Components/Button",
+      "componentName": "Button",
+      "args": [
+        "label",
+        "disabled"
+      ]
+    },
+    {
+      "filePath": "src/components/Button/Button.stories.tsx",
+      "line": 31,
+      "exportName": "Legacy",
+      "title": "Components/Button",
+      "componentName": "Button",
+      "args": [
+        "label"
+      ]
+    },
+    {
+      "filePath": "src/components/Card/Card.stories.tsx",
+      "line": 8,
+      "exportName": "Default",
+      "title": "Components/Card",
+      "componentName": "Card",
+      "args": [
+        "title",
+        "footer"
+      ]
+    },
+    {
+      "filePath": "src/components/Card/Card.stories.tsx",
+      "line": 12,
+      "exportName": "Elevated",
+      "title": "Components/Card",
+      "componentName": "Card",
+      "args": [
+        "title",
+        "elevated"
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "name": "color-brand",
+      "value": "#0a7cff",
+      "source": "css-variable:src/styles/tokens.css"
+    },
+    {
+      "name": "color-danger",
+      "value": "#d92d20",
+      "source": "css-variable:src/styles/tokens.css"
+    },
+    {
+      "name": "space-2",
+      "value": "8px",
+      "source": "css-variable:src/styles/tokens.css"
+    },
+    {
+      "name": "space-4",
+      "value": "16px",
+      "source": "css-variable:src/styles/tokens.css"
+    },
+    {
+      "name": "radius-md",
+      "value": "6px",
+      "source": "css-variable:src/styles/tokens.css"
+    },
+    {
+      "name": "radius.sm",
+      "value": "4px",
+      "source": "json:src/tokens/radius.tokens.json"
+    },
+    {
+      "name": "radius.md",
+      "value": "6px",
+      "source": "json:src/tokens/radius.tokens.json"
+    },
+    {
+      "name": "radius.pill",
+      "value": "999",
+      "source": "json:src/tokens/radius.tokens.json"
+    },
+    {
+      "name": "elevation.raised.shadow",
+      "value": "0 1px 2px rgba(0,0,0,0.2)",
+      "source": "json:src/tokens/radius.tokens.json"
+    },
+    {
+      "name": "color.brand",
+      "value": "#0a7cff",
+      "source": "ts-object:src/tokens/tokens.ts"
+    },
+    {
+      "name": "color.surface",
+      "value": "#ffffff",
+      "source": "ts-object:src/tokens/tokens.ts"
+    },
+    {
+      "name": "spacing.2",
+      "value": "8px",
+      "source": "ts-object:src/tokens/tokens.ts"
+    },
+    {
+      "name": "spacing.4",
+      "value": "16px",
+      "source": "ts-object:src/tokens/tokens.ts"
+    },
+    {
+      "name": "fontSize",
+      "value": "14",
+      "source": "ts-object:src/tokens/tokens.ts"
+    }
+  ],
+  "diagnostics": [
+    {
+      "filePath": "src/components/Button/Button.stories.tsx",
+      "line": 31,
+      "severity": "info",
+      "message": "Story \"Legacy\" uses Template.bind({}); its args are not read. Use an object story to list args."
+    },
+    {
+      "filePath": "src/components/Button/Button.tsx",
+      "line": 37,
+      "severity": "warning",
+      "message": "Dynamic CSS Modules key \"variant\" cannot be resolved statically."
+    },
+    {
+      "filePath": "src/components/Card/Card.tsx",
+      "line": 6,
+      "severity": "warning",
+      "message": "Props type \"CardProps\" is not declared in this file; only destructured props are listed."
+    },
+    {
+      "filePath": "src/components/Dynamic/Dynamic.tsx",
+      "line": 7,
+      "severity": "info",
+      "message": "Rest props (...rest) are spread; props not listed in the type are not extracted."
+    },
+    {
+      "filePath": "src/components/Dynamic/Dynamic.tsx",
+      "line": 10,
+      "severity": "warning",
+      "message": "Dynamic CSS Modules key \"dynamicKey\" cannot be resolved statically."
+    },
+    {
+      "filePath": "src/components/Dynamic/Dynamic.tsx",
+      "line": 11,
+      "severity": "warning",
+      "message": "Dynamic CSS Modules key \"weight\" cannot be resolved statically."
+    },
+    {
+      "filePath": "src/components/Dynamic/Dynamic.tsx",
+      "line": 17,
+      "severity": "info",
+      "message": "Anonymous default export of JSX is not recorded as a component; give it a name."
+    },
+    {
+      "filePath": "src/components/LegacyInput/LegacyInput.jsx",
+      "line": 4,
+      "severity": "info",
+      "message": "Component \"LegacyInput\" declares no props type; its props are not extracted."
+    }
+  ]
+}

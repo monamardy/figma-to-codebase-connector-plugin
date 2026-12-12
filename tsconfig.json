@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "types": [
+      "node",
+      "@figma/plugin-typings"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "packages/*/src/**/*.{ts,tsx}",
+    "packages/*/test/**/*.{ts,tsx}",
+    "apps/*/src/**/*.{ts,tsx}",
+    "apps/*/test/**/*.{ts,tsx}",
+    "vitest.config.ts"
+  ]
+}

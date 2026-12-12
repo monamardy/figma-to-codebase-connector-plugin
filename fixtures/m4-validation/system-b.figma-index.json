@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "fileKey": "fixture-b",
+  "fileName": "Synthetic design system B",
+  "scanScope": "all-pages",
+  "pagesScanned": [
+    "Components"
+  ],
+  "componentSets": [
+    {
+      "id": "set-chip",
+      "name": "Chip",
+      "pageName": "Components",
+      "description": "",
+      "variantGroups": [
+        {
+          "name": "Tone",
+          "values": [
+            "neutral",
+            "info"
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        }
+      ],
+      "instanceCount": 0
+    },
+    {
+      "id": "set-toggle",
+      "name": "Switch",
+      "pageName": "Components",
+      "description": "",
+      "variantGroups": [
+        {
+          "name": "Size",
+          "values": [
+            "sm",
+            "md"
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "Checked",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Disabled",
+          "type": "BOOLEAN"
+        }
+      ],
+      "instanceCount": 0
+    }
+  ],
+  "components": [
+    {
+      "id": "banner",
+      "name": "Banner",
+      "pageName": "Components",
+      "description": "",
+      "variantValues": {},
+      "properties": [
+        {
+          "name": "Message",
+          "type": "TEXT"
+        }
+      ],
+      "instanceCount": 0
+    }
+  ],
+  "variables": [
+    {
+      "id": "var-info",
+      "name": "color/info",
+      "collectionId": "c",
+      "resolvedType": "COLOR"
+    },
+    {
+      "id": "var-compact",
+      "name": "space/compact",
+      "collectionId": "c",
+      "resolvedType": "FLOAT"
+    },
+    {
+      "id": "var-radius",
+      "name": "radius/lg",
+      "collectionId": "c",
+      "resolvedType": "FLOAT"
+    }
+  ]
+}

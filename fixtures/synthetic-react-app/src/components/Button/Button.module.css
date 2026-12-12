@@ -1,0 +1,12 @@
+.root {
+  background: var(--color-brand);
+  border-radius: var(--radius-md);
+}
+
+.primary {
+  color: white;
+}
+
+.secondary {
+  color: var(--color-brand);
+}
